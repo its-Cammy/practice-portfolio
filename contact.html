@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>CONTACT ME | CAMILLA PATRICIA</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header id="main-header">
+        <h1>CAMILLA PATRICIA</h1>
+    </header>
+    <nav>
+        <ul class="nav-list">
+            <li><a class="nav-link" href="index.html">Home</a></li>
+            <li><a class="nav-link" href="about.html">About</a></li>
+            <li><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main id="content-area">
+        <section class="content-card">
+            <h2>Get in Touch</h2>
+            <p>
+                Got anything to share with me? Opinions, suggestions, or encouragement towards this
+                journey? Feel free to share it below and I'll give you a reply.
+            </p>
+
+            <form action="submit_form.php" method="post" class="contact-form">
+                <div class="form-row">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" placeholder="Your name" required>
+                </div>
+
+                <div class="form-row">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                </div>
+
+                <div class="form-row">
+                    <label for="subject">Subject:</label>
+                    <select id="subject" name="subject" required>
+                        <option value="">-- Choose a topic --</option>
+                        <option value="encouragement">Encouragement &amp; Cheer</option>
+                        <option value="suggestion">Feedback or Suggestion</option>
+                        <option value="collaboration">Collaboration or Project</option>
+                        <option value="general">Just Saying Hello</option>
+                    </select>
+                </div>
+
+                <div class="form-row">
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Write your note here..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn-submit">Send</button>
+            </form>
+        </section>
+
+        <section class="content-card">
+            <h2>Connect With Me</h2>
+            <address class="contact-links">
+                <p>Email: <a href="mailto:patriciacamilla202@gmail.com">patriciacamilla202@gmail.com</a></p>
+                <p>LinkedIn: <a href="https://www.linkedin.com/in/camilla-patricia-6a32b5238" target="_blank" rel="noopener noreferrer">linkedin.com/in/camilla-patricia-6a32b5238</a></p>
+                <p>Instagram: <a href="https://www.instagram.com/c_a.m.m.y" target="_blank" rel="noopener noreferrer">instagram.com/c_a.m.m.y</a></p>
+            </address>
+        </section>
+    </main>
+
+    <footer id="main-footer">
+        <p>&copy; 2026 Camilla Patricia. All rights reserved.</p>
+    </footer>
+</body>
+
+</html>
